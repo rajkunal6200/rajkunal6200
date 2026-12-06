@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f2027,50:203a43,100:2c5364&text=Kunal%20Raj&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Kunal Raj"/>
@@ -7,7 +6,7 @@
 
 ### Full Stack Developer | Python & TypeScript | AI Applications
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Python+%7C+TypeScript;Building+multilingual+applications;Exploring+multi-agent+commerce" alt="Translation, web development and applied AI"/>
+<img src="https://demolab.com" alt="Translation, web development and applied AI"/>
 
 <br>
 
@@ -34,13 +33,13 @@
 
 ```yaml
 Name     : Kunal Raj
-Focus    : Full-stack applications and applied AI
+Focus    : Full-stack applications, Voice AI, and Multi-agent systems
 Languages: Python and TypeScript
 ```
 
 ### 🚀 A Little About Me
 
-My projects explore how software handles language, from translating content in Polyglot to detecting spam in short messages. I also build web applications that connect React interfaces to Python APIs.
+I build intelligent full-stack applications combining Python backends with React and TypeScript interfaces. My work spans AI voice automation for CRM/ERP workflows, meeting intelligence, multi-agent commerce negotiation, and multilingual web platforms.
 
 ---
 
@@ -48,25 +47,25 @@ My projects explore how software handles language, from translating content in P
 
 ## 👨‍💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,ts,js" alt="python,ts,js"/>
+<img src="https://skillicons.dev" alt="python,ts,js,sql"/>
 
 ---
 
-## ⚙ Backend Development
+## ⚙ Backend & AI Development
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs" alt="fastapi,nodejs"/>
+<img src="https://skillicons.dev" alt="fastapi,nodejs,express,postgres"/>
 
 ---
 
 ## 🎨 Frontend
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="react,vite,tailwind"/>
+<img src="https://skillicons.dev" alt="react,nextjs,vite,tailwind"/>
 
 ---
 
-## 🛠 Tools
+## 🛠 Tools & DevOps
 
-<img src="https://skillicons.dev/icons?i=docker,git,github" alt="docker,git,github"/>
+<img src="https://skillicons.dev" alt="docker,git,github,linux,vscode,postman"/>
 
 ---
 
@@ -76,9 +75,47 @@ My projects explore how software handles language, from translating content in P
 <tr>
 <td width="50%" valign="top">
 
-## 🌐 Polyglot
+## 1️⃣ 🤖 AI Voice Agents (CRM & ERP)
 
-Translate and localize content with a multilingual web application.
+Intelligent voice agents integrated with CRM and ERP workflows for automated customer and business operations.
+
+### 🔹 Tech Stack
+
+Python · Voice AI · CRM/ERP APIs
+
+### ⭐ Highlights
+
+- Automated voice call handling
+- Real-time CRM & ERP workflow sync
+
+<a href="/rajkunal6200/ai-voice-agents-crm-erp">View repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+## 2️⃣ 🧠 Meet Mind AI
+
+AI-powered meeting assistant for smart transcription, summaries, and actionable insights.
+
+### 🔹 Tech Stack
+
+Python · LLMs · Speech-to-Text
+
+### ⭐ Highlights
+
+- Automated meeting summarization
+- Key decision & action-item extraction
+
+<a href="/rajkunal6200/Meet_Mind_AI">View repository →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 3️⃣ 🌐 Polyglot
+
+Translate and localize content seamlessly with a multilingual web application.
 
 ### 🔹 Tech Stack
 
@@ -86,15 +123,15 @@ FastAPI · React · TypeScript · Gemini
 
 ### ⭐ Highlights
 
-- Multilingual translation
+- Multilingual translation & localization
 - Docker support
 
-[View repository →](https://github.com/rajkunal6200/Polygot)
+<a href="/rajkunal6200/Polygot">View repository →</a>
 
 </td>
 <td width="50%" valign="top">
 
-## 🛒 AI Commerce Engine
+## 4️⃣ 🛒 AI Commerce Engine
 
 Explore how multiple agents negotiate and reach agreement on commerce decisions.
 
@@ -104,48 +141,30 @@ Node.js · Python · TypeScript
 
 ### ⭐ Highlights
 
-- Three-agent consensus
-- Razorpay integration
+- Three-agent consensus mechanism
+- Razorpay payment integration
 
-[View repository →](https://github.com/rajkunal6200/ai-commerce-engine)
+<a href="/rajkunal6200/ai-commerce-engine">View repository →</a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-## ⚡ Potter Community Platform
+## 5️⃣ 👁️ TRI-Netra
 
-A member portal for accessing community resources through a responsive dashboard.
-
-### 🔹 Tech Stack
-
-React · FastAPI · Pydantic
-
-### ⭐ Highlights
-
-- Registration and authentication
-- Client–server API integration
-
-[View repository →](https://github.com/rajkunal6200/potter-community-platform)
-
-</td>
-<td width="50%" valign="top">
-
-## 📧 Spam Detection
-
-Classify messages by turning their text into features for a supervised model.
+Intelligent monitoring and analytical platform built with modern TypeScript architecture.
 
 ### 🔹 Tech Stack
 
-NLP · TF-IDF · Supervised learning
+TypeScript · React · Full-Stack Web
 
 ### ⭐ Highlights
 
-- Text preprocessing
-- Model training and evaluation
+- Real-time insights & monitoring
+- Scalable TypeScript architecture
 
-[View repository →](https://github.com/rajkunal6200/spam-detection-website)
+<a href="/rajkunal6200/TRI-Netra">View repository →</a>
 
 </td>
 </tr>
@@ -220,10 +239,10 @@ NLP · TF-IDF · Supervised learning
 # 💡 Technical Expertise
 
 ```text
-✔ Python APIs with FastAPI
-✔ React interfaces with TypeScript
-✔ NLP and text classification
-✔ Multi-agent commerce applications
+✔ AI Voice Agents & CRM/ERP Automation
+✔ Python APIs with FastAPI & LLM Integration
+✔ React Interfaces with TypeScript
+✔ Multi-Agent Systems & Consensus Engines
 ```
 
 ---
@@ -232,8 +251,8 @@ NLP · TF-IDF · Supervised learning
 
 | Language tools | Web applications | Applied AI |
 |---|---|---|
-| Translation and localization | Community platforms | Agent negotiation |
-| Text preprocessing | Frontend–API integration | Message classification |
+| Translation and localization | Full-stack dashboards | Voice & conversational AI |
+| Speech & text processing | Frontend–API integration | Multi-agent negotiation |
 
 ---
 
