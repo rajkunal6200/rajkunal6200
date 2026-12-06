@@ -52,60 +52,75 @@ I enjoy building software at the intersection of language, web development, and 
 
 ## 🚀 Featured Projects
 
-### 🤖 AI Voice Agents (CRM & ERP)
+> A selection of projects exploring **voice automation, AI, multilingual tools, commerce, and monitoring**.
 
-Intelligent voice agents integrated with CRM and ERP workflows for automated customer and business operations.
+### 01 · 🤖 AI Voice Agents (CRM & ERP)
 
-**Tech stack:** Python · Voice AI · CRM/ERP APIs
+**Intelligent voice agents connected to business workflows.** Automates customer operations and synchronizes voice interactions with CRM and ERP systems.
 
-- Automated voice call handling
-- Real-time CRM and ERP workflow sync
+**What it does**
+- Handles voice calls automatically
+- Syncs workflows with CRM and ERP platforms in real time
 
-[View repository →](https://github.com/rajkunal6200/ai-voice-agents-crm-erp)
+**Tech:** `Python` · `Voice AI` · `CRM/ERP APIs`
 
-### 🧠 Meet Mind AI
+[![Explore AI Voice Agents](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/ai-voice-agents-crm-erp)
 
-AI-powered meeting assistant for smart transcription, summaries, and actionable insights.
+---
 
-**Tech stack:** Python · LLMs · Speech-to-Text
+### 02 · 🧠 Meet Mind AI
 
-- Automated meeting summarization
-- Key decision and action-item extraction
+**Turn meetings into useful outcomes.** An AI-powered assistant for transcription, meeting summaries, and actionable insights.
 
-[View repository →](https://github.com/rajkunal6200/Meet_Mind_AI)
+**What it does**
+- Creates automated meeting summaries
+- Extracts key decisions and action items
 
-### 🌐 Polyglot
+**Tech:** `Python` · `LLMs` · `Speech-to-Text`
 
-Translate and localize content seamlessly with a multilingual web application.
+[![Explore Meet Mind AI](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/Meet_Mind_AI)
 
-**Tech stack:** FastAPI · React · TypeScript · Gemini
+---
 
-- Multilingual translation and localization
-- Docker support
+### 03 · 🌐 Polyglot
 
-[View repository →](https://github.com/rajkunal6200/Polygot)
+**Make content work across languages.** A multilingual web application for translation and localization.
 
-### 🛒 AI Commerce Engine
+**What it does**
+- Supports multilingual translation and localization
+- Includes Docker support
 
-Explore how multiple agents negotiate and reach agreement on commerce decisions.
+**Tech:** `FastAPI` · `React` · `TypeScript` · `Gemini`
 
-**Tech stack:** Node.js · Python · TypeScript
+[![Explore Polyglot](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/Polygot)
 
-- Three-agent consensus mechanism
-- Razorpay payment integration
+---
 
-[View repository →](https://github.com/rajkunal6200/ai-commerce-engine)
+### 04 · 🛒 AI Commerce Engine
 
-### 👁️ TRI-Netra
+**Explore how multiple agents can make commerce decisions together.** A multi-agent system built around negotiation and consensus.
 
-Intelligent monitoring and analytical platform built with modern TypeScript architecture.
+**What it does**
+- Uses a three-agent consensus mechanism
+- Integrates Razorpay payments
 
-**Tech stack:** TypeScript · React · Full-Stack Web
+**Tech:** `Node.js` · `Python` · `TypeScript`
 
-- Real-time insights and monitoring
-- Scalable TypeScript architecture
+[![Explore AI Commerce Engine](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/ai-commerce-engine)
 
-[View repository →](https://github.com/rajkunal6200/TRI-Netra)
+---
+
+### 05 · 👁️ TRI-Netra
+
+**A monitoring and analytics platform** built with a modern TypeScript architecture.
+
+**What it does**
+- Provides real-time insights and monitoring
+- Focuses on scalable TypeScript architecture
+
+**Tech:** `TypeScript` · `React` · `Full-Stack Web`
+
+[![Explore TRI-Netra](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/TRI-Netra)
 
 ---
 
