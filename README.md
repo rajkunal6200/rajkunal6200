@@ -134,37 +134,7 @@ Intelligent monitoring and analytical platform built with modern TypeScript arch
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rajkunal6200&theme=tokyonight" alt="Most committed languages" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rajkunal6200&theme=tokyonight&utcOffset=5.5" alt="Productive time" />
 
-</div>
-
-### 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=rajkunal6200&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
-### 📈 Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajkunal6200&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=bf91f3&area=true&area_color=70a5fd&hide_border=true" alt="GitHub contribution graph" />
-
-</div>
-
-### 🏆 GitHub Profile Summary
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rajkunal6200&theme=tokyonight" alt="GitHub profile summary" />
-
-</div>
-
-### 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rajkunal6200&theme=tokyonight&margin-w=15&margin-h=15&row=2&column=4" alt="GitHub trophies" />
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=rajkunal6200&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
