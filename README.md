@@ -54,88 +54,103 @@ I enjoy building software at the intersection of language, web development, and 
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1400&color=38BDF8&center=true&vCenter=true&width=700&lines=Ideas+in+motion;Voice+AI+%E2%80%A2+Multilingual+apps+%E2%80%A2+Multi-agent+systems" alt="Featured projects: ideas in motion" />
+
+*A showcase of projects exploring voice automation, applied AI, multilingual tools, commerce, and monitoring.*
+
+</div>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI Voice Agents<br/><sub>CRM & ERP AUTOMATION</sub>
+<div align="center">
+<a href="https://github.com/rajkunal6200/ai-voice-agents-crm-erp"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=105&section=header&text=VOICE%20AGENTS&fontSize=25&fontColor=ffffff&animation=fadeIn&color=0:0f172a,100:0891b2" alt="AI Voice Agents" /></a>
 
-Intelligent voice agents integrated with CRM and ERP workflows for automated customer and business operations.
+### 🤖 AI Voice Agents
+**CRM & ERP automation, powered by voice.** Connects voice interactions with business workflows.
 
-**Highlights**
-- Automated voice call handling
-- Real-time CRM and ERP workflow sync
+`Python` `Voice AI` `CRM/ERP APIs`
 
-**Stack:** `Python` `Voice AI` `CRM/ERP APIs`
-
-<a href="https://github.com/rajkunal6200/ai-voice-agents-crm-erp"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore AI Voice Agents" /></a>
+[![Explore project](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/ai-voice-agents-crm-erp)
+</div>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Meet Mind AI<br/><sub>MEETING INTELLIGENCE</sub>
+<div align="center">
+<a href="https://github.com/rajkunal6200/Meet_Mind_AI"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=105&section=header&text=MEET%20MIND%20AI&fontSize=25&fontColor=ffffff&animation=fadeIn&color=0:1e1b4b,100:7c3aed" alt="Meet Mind AI" /></a>
 
-AI-powered meeting assistant for transcription, summaries, and actionable insights.
+### 🧠 Meet Mind AI
+**Turn meetings into useful outcomes.** Creates summaries and extracts decisions and action items.
 
-**Highlights**
-- Automated meeting summaries
-- Key decision and action-item extraction
+`Python` `LLMs` `Speech-to-Text`
 
-**Stack:** `Python` `LLMs` `Speech-to-Text`
-
-<a href="https://github.com/rajkunal6200/Meet_Mind_AI"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore Meet Mind AI" /></a>
+[![Explore project](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/Meet_Mind_AI)
+</div>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Polyglot<br/><sub>MULTILINGUAL TRANSLATION</sub>
+<div align="center">
+<a href="https://github.com/rajkunal6200/Polygot"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=105&section=header&text=POLYGLOT&fontSize=25&fontColor=ffffff&animation=fadeIn&color=0:164e63,100:06b6d4" alt="Polyglot" /></a>
 
-A multilingual web application for translating and localizing content.
+### 🌐 Polyglot
+**Make content work across languages.** A multilingual application for translation and localization, with Docker support.
 
-**Highlights**
-- Translation and localization workflows
-- Docker support
+`FastAPI` `React` `TypeScript` `Gemini`
 
-**Stack:** `FastAPI` `React` `TypeScript` `Gemini`
-
-<a href="https://github.com/rajkunal6200/Polygot"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore Polyglot" /></a>
+[![Explore project](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/Polygot)
+</div>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 AI Commerce Engine<br/><sub>MULTI-AGENT COMMERCE</sub>
+<div align="center">
+<a href="https://github.com/rajkunal6200/ai-commerce-engine"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=105&section=header&text=AI%20COMMERCE&fontSize=25&fontColor=ffffff&animation=fadeIn&color=0:422006,100:f59e0b" alt="AI Commerce Engine" /></a>
 
-A multi-agent system exploring negotiation and consensus for commerce decisions.
+### 🛒 AI Commerce Engine
+**Multiple agents, one commerce decision.** A negotiation and consensus system with Razorpay payments.
 
-**Highlights**
-- Three-agent consensus mechanism
-- Razorpay payment integration
+`Node.js` `Python` `TypeScript`
 
-**Stack:** `Node.js` `Python` `TypeScript`
-
-<a href="https://github.com/rajkunal6200/ai-commerce-engine"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore AI Commerce Engine" /></a>
+[![Explore project](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/ai-commerce-engine)
+</div>
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 👁️ TRI-Netra<br/><sub>REAL-TIME MONITORING & ANALYTICS</sub>
+<div align="center">
+<a href="https://github.com/rajkunal6200/TRI-Netra"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=105&section=header&text=TRI-NETRA&fontSize=25&fontColor=ffffff&animation=fadeIn&color=0:172554,100:2563eb" alt="TRI-Netra" /></a>
 
-An intelligent monitoring and analytical platform built with a modern TypeScript architecture.
+### 👁️ TRI-Netra
+**Monitoring and analytics, built for insights.** A real-time monitoring platform with a scalable TypeScript architecture.
 
-**Highlights:** Real-time insights · Monitoring · Scalable TypeScript architecture  
-**Stack:** `TypeScript` `React` `Full-Stack Web`
+`TypeScript` `React` `Full-Stack Web`
 
-<a href="https://github.com/rajkunal6200/TRI-Netra"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore TRI-Netra" /></a>
+[![Explore project](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/TRI-Netra)
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### ✨ What ties them together?
+
+**Practical software with thoughtful AI.** From multilingual experiences and meeting insights to voice workflows and agent-based decisions, these projects combine useful ideas with full-stack engineering.
+
+`Build` → `Learn` → `Improve`
+
+</div>
 
 </td>
 </tr>
 </table>
-
-</div>
 
 ---
 
@@ -170,11 +185,11 @@ An intelligent monitoring and analytical platform built with a modern TypeScript
 
 ---
 
-## 📅 GitHub Contribution Graph
+## 🌱 Contribution Graph
 
 <div align="center">
 
-<img width="100%" src="https://ghchart.rshah.org/0891b2/rajkunal6200" alt="GitHub contribution graph for rajkunal6200" />
+[![Kunal's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rajkunal6200&theme=tokyo-night&hide_border=true&area=true)](https://github.com/rajkunal6200)
 
 </div>
 
