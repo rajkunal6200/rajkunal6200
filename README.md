@@ -178,8 +178,13 @@ TypeScript · React · Full-Stack Web
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rajkunal6200&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajkunal6200&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rajkunal6200&theme=tokyonight" alt="GitHub statistics"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rajkunal6200&theme=tokyonight" alt="Most used languages"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rajkunal6200&theme=tokyonight" alt="Most committed languages"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rajkunal6200&theme=tokyonight&utcOffset=5.5" alt="Productive time"/>
 
 </div>
 
@@ -199,7 +204,7 @@ TypeScript · React · Full-Stack Web
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajkunal6200&theme=tokyo-night&hide_border=true" alt="📈 Contribution Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajkunal6200&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=bf91f3&area=true&area_color=70a5fd&hide_border=true" alt="GitHub Contribution Graph"/>
 
 </div>
 
