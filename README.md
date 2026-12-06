@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f2027,50:203a43,100:2c5364&text=Kunal%20Raj&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Kunal Raj"/>
@@ -6,7 +7,7 @@
 
 ### Full Stack Developer | Python & TypeScript | AI Applications
 
-<img src="https://demolab.com" alt="Translation, web development and applied AI"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Python+%7C+TypeScript;Building+multilingual+applications;Exploring+multi-agent+commerce" alt="Translation, web development and applied AI"/>
 
 <br>
 
@@ -33,13 +34,13 @@
 
 ```yaml
 Name     : Kunal Raj
-Focus    : Full-stack applications, Voice AI, and Multi-agent systems
+Focus    : Full-stack applications and applied AI
 Languages: Python and TypeScript
 ```
 
 ### 🚀 A Little About Me
 
-I build intelligent full-stack applications combining Python backends with React and TypeScript interfaces. My work spans AI voice automation for CRM/ERP workflows, meeting intelligence, multi-agent commerce negotiation, and multilingual web platforms.
+My projects explore how software handles language, from translating content in Polyglot to detecting spam in short messages. I also build web applications that connect React interfaces to Python APIs.
 
 ---
 
@@ -47,25 +48,26 @@ I build intelligent full-stack applications combining Python backends with React
 
 ## 👨‍💻 Programming Languages
 
-<img src="https://skillicons.dev" alt="python,ts,js,sql"/>
+<img src="https://skillicons.dev/icons?i=python,ts,js" alt="python,ts,js"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 
 ---
 
 ## ⚙ Backend & AI Development
 
-<img src="https://skillicons.dev" alt="fastapi,nodejs,express,postgres"/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres" alt="fastapi,nodejs,express,postgres"/>
 
 ---
 
 ## 🎨 Frontend
 
-<img src="https://skillicons.dev" alt="react,nextjs,vite,tailwind"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" alt="react,nextjs,vite,tailwind"/>
 
 ---
 
 ## 🛠 Tools & DevOps
 
-<img src="https://skillicons.dev" alt="docker,git,github,linux,vscode,postman"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman" alt="docker,git,github,linux,vscode,postman"/>
 
 ---
 
@@ -88,7 +90,7 @@ Python · Voice AI · CRM/ERP APIs
 - Automated voice call handling
 - Real-time CRM & ERP workflow sync
 
-<a href="/rajkunal6200/ai-voice-agents-crm-erp">View repository →</a>
+[View repository →](https://github.com/rajkunal6200/ai-voice-agents-crm-erp)
 
 </td>
 <td width="50%" valign="top">
@@ -106,7 +108,7 @@ Python · LLMs · Speech-to-Text
 - Automated meeting summarization
 - Key decision & action-item extraction
 
-<a href="/rajkunal6200/Meet_Mind_AI">View repository →</a>
+[View repository →](https://github.com/rajkunal6200/Meet_Mind_AI)
 
 </td>
 </tr>
@@ -126,7 +128,7 @@ FastAPI · React · TypeScript · Gemini
 - Multilingual translation & localization
 - Docker support
 
-<a href="/rajkunal6200/Polygot">View repository →</a>
+[View repository →](https://github.com/rajkunal6200/Polygot)
 
 </td>
 <td width="50%" valign="top">
@@ -144,7 +146,7 @@ Node.js · Python · TypeScript
 - Three-agent consensus mechanism
 - Razorpay payment integration
 
-<a href="/rajkunal6200/ai-commerce-engine">View repository →</a>
+[View repository →](https://github.com/rajkunal6200/ai-commerce-engine)
 
 </td>
 </tr>
@@ -164,7 +166,7 @@ TypeScript · React · Full-Stack Web
 - Real-time insights & monitoring
 - Scalable TypeScript architecture
 
-<a href="/rajkunal6200/TRI-Netra">View repository →</a>
+[View repository →](https://github.com/rajkunal6200/TRI-Netra)
 
 </td>
 </tr>
@@ -239,10 +241,10 @@ TypeScript · React · Full-Stack Web
 # 💡 Technical Expertise
 
 ```text
-✔ AI Voice Agents & CRM/ERP Automation
-✔ Python APIs with FastAPI & LLM Integration
-✔ React Interfaces with TypeScript
-✔ Multi-Agent Systems & Consensus Engines
+✔ Python APIs with FastAPI
+✔ React interfaces with TypeScript
+✔ NLP and text classification
+✔ Multi-agent commerce applications
 ```
 
 ---
@@ -251,8 +253,8 @@ TypeScript · React · Full-Stack Web
 
 | Language tools | Web applications | Applied AI |
 |---|---|---|
-| Translation and localization | Full-stack dashboards | Voice & conversational AI |
-| Speech & text processing | Frontend–API integration | Multi-agent negotiation |
+| Translation and localization | Community platforms | Agent negotiation |
+| Text preprocessing | Frontend–API integration | Message classification |
 
 ---
 
