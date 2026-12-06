@@ -189,7 +189,7 @@ I enjoy building software at the intersection of language, web development, and 
 
 <div align="center">
 
-[![Kunal's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rajkunal6200&theme=tokyo-night&hide_border=true&area=true)](https://github.com/rajkunal6200)
+<a href="https://github.com/rajkunal6200"><img src="https://ghchart.rshah.org/38bdf8/rajkunal6200" alt="Kunal's GitHub contribution graph" /></a>
 
 </div>
 
