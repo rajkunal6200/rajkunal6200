@@ -1,265 +1,137 @@
-<div align="center">
+🌐 Connect With Me
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f2027,50:203a43,100:2c5364&text=Kunal%20Raj&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Kunal Raj"/>
 
-# 👋 Hi, I'm Kunal Raj
+💫 About Me
 
-### Full Stack Developer | Python & TypeScript | AI Applications
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Python+%7C+TypeScript;Building+multilingual+applications;Exploring+multi-agent+commerce" alt="Translation, web development and applied AI"/>
-
-<br>
-
-<a href="https://github.com/rajkunal6200?tab=followers"><img src="https://img.shields.io/github/followers/rajkunal6200?style=for-the-badge&logo=github" alt="GitHub followers"/></a>
-<img src="https://komarev.com/ghpvc/?username=rajkunal6200&style=for-the-badge&color=0e75b6" alt="Profile views"/>
-
-</div>
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/rajkunal6200"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/rajkunal6200?tab=repositories"><img src="https://img.shields.io/badge/Projects-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-<a href="https://github.com/rajkunal6200/neetcode-submissions"><img src="https://img.shields.io/badge/Coding%20Practice-AF621B?style=for-the-badge&logo=github&logoColor=white" alt="Coding Practice"/></a>
-
-</div>
-
----
-
-# 💫 About Me
-
-```yaml
+yaml
 Name     : Kunal Raj
-Focus    : Full-stack applications and applied AI
+Focus    : Full-stack applications, Voice AI, and Multi-agent systems
 Languages: Python and TypeScript
-```
+Use code with caution.
 
-### 🚀 A Little About Me
+🚀 A Little About Me
 
-My projects explore how software handles language, from translating content in Polyglot to detecting spam in short messages. I also build web applications that connect React interfaces to Python APIs.
+I build intelligent full-stack applications combining Python backends with React and TypeScript interfaces. My work spans AI voice automation for CRM/ERP workflows, meeting intelligence, multi-agent commerce negotiation, and multilingual web platforms.
 
----
+💻 Tech Stack
 
-# 💻 Tech Stack
 
-## 👨‍💻 Programming Languages
+👨‍💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,ts,js" alt="python,ts,js"/>
 
----
+⚙ Backend Development
 
-## ⚙ Backend Development
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs" alt="fastapi,nodejs"/>
+🎨 Frontend
 
----
 
-## 🎨 Frontend
+🛠 Tools
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="react,vite,tailwind"/>
 
----
+🚀 Featured Projects
 
-## 🛠 Tools
 
-<img src="https://skillicons.dev/icons?i=docker,git,github" alt="docker,git,github"/>
+1️⃣ 🤖 AI Voice Agents (CRM & ERP)
 
----
+Intelligent voice agents integrated with CRM and ERP workflows for automated customer and business operations.
 
-# 🚀 Featured Projects
+🔹 Tech Stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Python · Voice AI · CRM/ERP APIs
 
-## 🌐 Polyglot
+⭐ Highlights
 
-Translate and localize content with a multilingual web application.
+• Automated voice call handling
+• Real-time CRM & ERP workflow sync
+View repository → | ## 2️⃣ 🧠 Meet Mind AI
+AI-powered meeting assistant for smart transcription, summaries, and actionable insights.
 
-### 🔹 Tech Stack
+🔹 Tech Stack
+
+Python · LLMs · Speech-to-Text
+
+⭐ Highlights
+
+• Automated meeting summarization
+• Key decision & action-item extraction
+View repository →
+
+3️⃣ 🌐 Polyglot
+
+Translate and localize content seamlessly with a multilingual web application.
+
+🔹 Tech Stack
 
 FastAPI · React · TypeScript · Gemini
 
-### ⭐ Highlights
+⭐ Highlights
 
-- Multilingual translation
-- Docker support
-
-[View repository →](https://github.com/rajkunal6200/Polygot)
-
-</td>
-<td width="50%" valign="top">
-
-## 🛒 AI Commerce Engine
-
+• Multilingual translation & localization
+• Docker support
+View repository → | ## 4️⃣ 🛒 AI Commerce Engine
 Explore how multiple agents negotiate and reach agreement on commerce decisions.
 
-### 🔹 Tech Stack
+🔹 Tech Stack
 
 Node.js · Python · TypeScript
 
-### ⭐ Highlights
+⭐ Highlights
 
-- Three-agent consensus
-- Razorpay integration
+• Three-agent consensus mechanism
+• Razorpay payment integration
+View repository →
 
-[View repository →](https://github.com/rajkunal6200/ai-commerce-engine)
+5️⃣ 👁️ TRI-Netra
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Intelligent monitoring and analytical platform built with modern TypeScript architecture.
 
-## ⚡ Potter Community Platform
+🔹 Tech Stack
 
-A member portal for accessing community resources through a responsive dashboard.
+TypeScript · React · Full-Stack Web
 
-### 🔹 Tech Stack
+⭐ Highlights
 
-React · FastAPI · Pydantic
+• Real-time insights & monitoring
+• Scalable TypeScript architecture
+View repository → |
 
-### ⭐ Highlights
+🔥 GitHub Streak
 
-- Registration and authentication
-- Client–server API integration
 
-[View repository →](https://github.com/rajkunal6200/potter-community-platform)
+📈 Contribution Graph
 
-</td>
-<td width="50%" valign="top">
 
-## 📧 Spam Detection
+🏆 GitHub Profile Summary
 
-Classify messages by turning their text into features for a supervised model.
 
-### 🔹 Tech Stack
+🏅 GitHub Trophies
 
-NLP · TF-IDF · Supervised learning
 
-### ⭐ Highlights
+💻 Coding Profiles
 
-- Text preprocessing
-- Model training and evaluation
 
-[View repository →](https://github.com/rajkunal6200/spam-detection-website)
+💡 Technical Expertise
 
-</td>
-</tr>
-</table>
+text
+✔ AI Voice Agents & CRM/ERP Automation
+✔ Python APIs with FastAPI & LLM Integration
+✔ React Interfaces with TypeScript
+✔ Multi-Agent Systems & Consensus Engines
+Use code with caution.
 
----
+💼 Areas of Interest
 
-# 📊 GitHub Analytics
 
-<div align="center">
+Language tools	Web applications	Applied AI
+Translation and localization
+	Full-stack dashboards	Voice & conversational AI
+Speech & text processing
+	Frontend–API integration	Multi-agent negotiation
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rajkunal6200&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajkunal6200&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
-</div>
+📬 Let's Connect
 
----
 
-# 🔥 GitHub Streak
+💬 Quote
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=rajkunal6200&theme=tokyonight&hide_border=true" alt="🔥 GitHub Streak"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajkunal6200&theme=tokyo-night&hide_border=true" alt="📈 Contribution Graph"/>
-
-</div>
-
----
-
-# 🏆 GitHub Profile Summary
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rajkunal6200&theme=tokyonight" alt="🏆 GitHub Profile Summary"/>
-
-</div>
-
----
-
-# 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rajkunal6200&theme=tokyonight&margin-w=15&margin-h=15&row=2&column=4" alt="🏅 GitHub Trophies"/>
-
-</div>
-
----
-
-# 💻 Coding Profiles
-
-<div align="center">
-
-| Platform | Profile |
-|---|---|
-| 🐙 GitHub | [@rajkunal6200](https://github.com/rajkunal6200) |
-| ☕ Coding practice | [NeetCode submissions](https://github.com/rajkunal6200/neetcode-submissions) |
-
-</div>
-
----
-
-# 💡 Technical Expertise
-
-```text
-✔ Python APIs with FastAPI
-✔ React interfaces with TypeScript
-✔ NLP and text classification
-✔ Multi-agent commerce applications
-```
-
----
-
-# 💼 Areas of Interest
-
-| Language tools | Web applications | Applied AI |
-|---|---|---|
-| Translation and localization | Community platforms | Agent negotiation |
-| Text preprocessing | Frontend–API integration | Message classification |
-
----
-
-# 📬 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/rajkunal6200"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/rajkunal6200?tab=repositories"><img src="https://img.shields.io/badge/Projects-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-<a href="https://github.com/rajkunal6200/neetcode-submissions"><img src="https://img.shields.io/badge/Coding%20Practice-AF621B?style=for-the-badge&logo=github&logoColor=white" alt="Coding Practice"/></a>
-
-</div>
-
----
-
-# 💬 Quote
-
-> “First, solve the problem. Then, write the code.”
-
----
-
-<div align="center">
-
-## 🚀 Thanks for Visiting My Profile!
-
-### ⭐ If you like my work, consider starring my repositories.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="Wave footer"/>
-
-</div>
+“First, solve the problem. Then, write the code.”
