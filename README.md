@@ -52,75 +52,90 @@ I enjoy building software at the intersection of language, web development, and 
 
 ## 🚀 Featured Projects
 
-> A selection of projects exploring **voice automation, AI, multilingual tools, commerce, and monitoring**.
+<div align="center">
 
-### 01 · 🤖 AI Voice Agents (CRM & ERP)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Intelligent voice agents connected to business workflows.** Automates customer operations and synchronizes voice interactions with CRM and ERP systems.
+### 🤖 AI Voice Agents<br/><sub>CRM & ERP AUTOMATION</sub>
 
-**What it does**
-- Handles voice calls automatically
-- Syncs workflows with CRM and ERP platforms in real time
+Intelligent voice agents integrated with CRM and ERP workflows for automated customer and business operations.
 
-**Tech:** `Python` · `Voice AI` · `CRM/ERP APIs`
+**Highlights**
+- Automated voice call handling
+- Real-time CRM and ERP workflow sync
 
-[![Explore AI Voice Agents](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/ai-voice-agents-crm-erp)
+**Stack:** `Python` `Voice AI` `CRM/ERP APIs`
 
----
+<a href="https://github.com/rajkunal6200/ai-voice-agents-crm-erp"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore AI Voice Agents" /></a>
 
-### 02 · 🧠 Meet Mind AI
+</td>
+<td width="50%" valign="top">
 
-**Turn meetings into useful outcomes.** An AI-powered assistant for transcription, meeting summaries, and actionable insights.
+### 🧠 Meet Mind AI<br/><sub>MEETING INTELLIGENCE</sub>
 
-**What it does**
-- Creates automated meeting summaries
-- Extracts key decisions and action items
+AI-powered meeting assistant for transcription, summaries, and actionable insights.
 
-**Tech:** `Python` · `LLMs` · `Speech-to-Text`
+**Highlights**
+- Automated meeting summaries
+- Key decision and action-item extraction
 
-[![Explore Meet Mind AI](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/Meet_Mind_AI)
+**Stack:** `Python` `LLMs` `Speech-to-Text`
 
----
+<a href="https://github.com/rajkunal6200/Meet_Mind_AI"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore Meet Mind AI" /></a>
 
-### 03 · 🌐 Polyglot
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Make content work across languages.** A multilingual web application for translation and localization.
+### 🌐 Polyglot<br/><sub>MULTILINGUAL TRANSLATION</sub>
 
-**What it does**
-- Supports multilingual translation and localization
-- Includes Docker support
+A multilingual web application for translating and localizing content.
 
-**Tech:** `FastAPI` · `React` · `TypeScript` · `Gemini`
+**Highlights**
+- Translation and localization workflows
+- Docker support
 
-[![Explore Polyglot](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/Polygot)
+**Stack:** `FastAPI` `React` `TypeScript` `Gemini`
 
----
+<a href="https://github.com/rajkunal6200/Polygot"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore Polyglot" /></a>
 
-### 04 · 🛒 AI Commerce Engine
+</td>
+<td width="50%" valign="top">
 
-**Explore how multiple agents can make commerce decisions together.** A multi-agent system built around negotiation and consensus.
+### 🛒 AI Commerce Engine<br/><sub>MULTI-AGENT COMMERCE</sub>
 
-**What it does**
-- Uses a three-agent consensus mechanism
-- Integrates Razorpay payments
+A multi-agent system exploring negotiation and consensus for commerce decisions.
 
-**Tech:** `Node.js` · `Python` · `TypeScript`
+**Highlights**
+- Three-agent consensus mechanism
+- Razorpay payment integration
 
-[![Explore AI Commerce Engine](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/ai-commerce-engine)
+**Stack:** `Node.js` `Python` `TypeScript`
 
----
+<a href="https://github.com/rajkunal6200/ai-commerce-engine"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore AI Commerce Engine" /></a>
 
-### 05 · 👁️ TRI-Netra
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-**A monitoring and analytics platform** built with a modern TypeScript architecture.
+### 👁️ TRI-Netra<br/><sub>REAL-TIME MONITORING & ANALYTICS</sub>
 
-**What it does**
-- Provides real-time insights and monitoring
-- Focuses on scalable TypeScript architecture
+An intelligent monitoring and analytical platform built with a modern TypeScript architecture.
 
-**Tech:** `TypeScript` · `React` · `Full-Stack Web`
+**Highlights:** Real-time insights · Monitoring · Scalable TypeScript architecture  
+**Stack:** `TypeScript` `React` `Full-Stack Web`
 
-[![Explore TRI-Netra](https://img.shields.io/badge/EXPLORE_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajkunal6200/TRI-Netra)
+<a href="https://github.com/rajkunal6200/TRI-Netra"><img src="https://img.shields.io/badge/Explore_Project-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore TRI-Netra" /></a>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
@@ -150,6 +165,16 @@ I enjoy building software at the intersection of language, web development, and 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rajkunal6200&theme=tokyonight&utcOffset=5.5" alt="Productive time" />
 
 <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=rajkunal6200&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 📅 GitHub Contribution Graph
+
+<div align="center">
+
+<img width="100%" src="https://ghchart.rshah.org/0891b2/rajkunal6200" alt="GitHub contribution graph for rajkunal6200" />
 
 </div>
 
